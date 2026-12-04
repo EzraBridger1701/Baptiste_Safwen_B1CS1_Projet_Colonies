@@ -36,7 +36,6 @@ int count_alive(const t_grid *g, int i) {
 }
 
 int colony_size(const t_grid *g, t_grid *visited, int x, int y) {
-
     if (grid_get(g, x, y) == 0 || grid_get(visited, x, y) == 1) {
         return 0;
     }
