@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "b1-cs1"
+assignment: "colonies"
+owner:
+  username: "EzraBridger1701"
+  id: 349490018
+  accepted_at: "2026-11-19T11:26:06Z"
+source:
+  owner: "b1-sdda-2627"
+  owner_id: 354518351
+  repo: "colonies-template"
+  branch: "main"

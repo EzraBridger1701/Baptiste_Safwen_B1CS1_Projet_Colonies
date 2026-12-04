@@ -1,0 +1,40 @@
+# Exécutables
+main
+test_part*
+*.out
+*.exe
+
+# Fichiers objets
+*.o
+*.a
+*.so
+
+# Fichiers de build
+*.d
+*.dSYM/
+build/
+cmake-build-*/
+
+# Fichiers Valgrind
+vgcore.*
+*.log
+
+# Fichiers temporaires
+*~
+*.swp
+.DS_Store
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.iml
+.clangd/
+compile_commands.json
+
+# Fichiers de sortie
+output/*
+!output/.gitkeep
+
+# Fichiers de debug
+*.core
+core

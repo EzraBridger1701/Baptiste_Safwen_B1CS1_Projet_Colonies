@@ -1,0 +1,2 @@
+# Fins de ligne Unix pour les scripts, y compris sous Windows
+*.sh text eol=lf
