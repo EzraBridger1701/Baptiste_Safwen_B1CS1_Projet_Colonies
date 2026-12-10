@@ -7,7 +7,8 @@ include_directories(headers tests/unity)
 
 # Les nouvelles parties ajoutent leurs fichiers : pas de liste à tenir à jour.
 file(GLOB SOURCES CONFIGURE_DEPENDS src/*.c)
-set(LIB_SOURCES ${SOURCES})
+set(LIB_SOURCES ${SOURCES}
+        life.c)
 list(FILTER LIB_SOURCES EXCLUDE REGEX "src/main\\.c$")
 
 add_executable(main ${SOURCES})
